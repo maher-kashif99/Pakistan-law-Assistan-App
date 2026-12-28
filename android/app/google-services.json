@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "190720551205",
+    "project_id": "pakistan-law-assistant",
+    "storage_bucket": "pakistan-law-assistant.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:190720551205:android:3cda91f9b969c0153452cc",
+        "android_client_info": {
+          "package_name": "com.pakistan.lawassistant"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "190720551205-j7dbjaqht7pmbe7e6i2n24hcvv1oq1bj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.pakistan.lawassistant",
+            "certificate_hash": "a146ec59126e213576683bb2d67d0c1d9fe91a66"
+          }
+        },
+        {
+          "client_id": "190720551205-8focanlrsasmg8qcu2dj9nn4fjl97spe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_wH6eMUo5EVQ4KJAQ6Mkq9KvbiNDVfU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "190720551205-8focanlrsasmg8qcu2dj9nn4fjl97spe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
